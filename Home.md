@@ -55,15 +55,6 @@
 > Chosse dependencies / 여기서는 Spring Web 만 선택
 > ![image](https://user-images.githubusercontent.com/26846464/159671899-bb12f9f3-7ae4-4f4e-95ba-02df19cba392.png)  
 > Generate into this folder / 프로젝트 생성 경로 지정
-  
-> * Workspace open  
-> ![image](https://user-images.githubusercontent.com/26846464/159672567-73df2735-a264-4d31-8992-7ccc90b44601.png)  
-> ![image](https://user-images.githubusercontent.com/26846464/159672964-c25ef322-8a26-4a15-a262-ad91d532f15c.png)  
-> 좀 기다리면 환경구축이 완료 됨.(좌측 탐색기에 'target' 디렉토리가 생성되면 구축 완료)  
-> ![image](https://user-images.githubusercontent.com/26846464/159673257-8f949416-f59c-44ad-b956-c95060c4d9dc.png)  
-> test 로 옮겨서 소스라인에 녹색 화살표를 눌러 테스트 진행  
-> ![image](https://user-images.githubusercontent.com/26846464/159673441-2b17226e-67e0-4815-b030-f88fdcdc3f1e.png)  
-> 서버 테스트 완료된 모습  
 
 > 2. Spring Initializr 
 > * Connect to Website(start.spring.io) : [link](https://start.spring.io/)
@@ -74,3 +65,15 @@
 > Generate : Zip Download
 > Explore And Download 
 > ![image](https://user-images.githubusercontent.com/26846464/159812788-1291fb63-acbc-4d52-9240-be52707a4179.png)  
+> 압축 풀고 VSCode로 폴더 지정
+> ![image](https://user-images.githubusercontent.com/26846464/159813059-6d0b22a8-1476-4e0e-a0cd-0cfdc4b33371.png)  
+> ![image](https://user-images.githubusercontent.com/26846464/159813088-7b4e6416-3e3b-4108-965d-053436148fcb.png)  
+
+> * Workspace open  
+> ![image](https://user-images.githubusercontent.com/26846464/159672567-73df2735-a264-4d31-8992-7ccc90b44601.png)  
+> ![image](https://user-images.githubusercontent.com/26846464/159672964-c25ef322-8a26-4a15-a262-ad91d532f15c.png)  
+> 좀 기다리면 환경구축이 완료 됨.(좌측 탐색기에 'target' 디렉토리가 생성되면 구축 완료)  
+> ![image](https://user-images.githubusercontent.com/26846464/159673257-8f949416-f59c-44ad-b956-c95060c4d9dc.png)  
+> test 로 옮겨서 소스라인에 녹색 화살표를 눌러 테스트 진행  
+> ![image](https://user-images.githubusercontent.com/26846464/159673441-2b17226e-67e0-4815-b030-f88fdcdc3f1e.png)  
+> 서버 테스트 완료된 모습  
