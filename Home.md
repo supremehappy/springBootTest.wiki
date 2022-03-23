@@ -3,19 +3,19 @@
 
 ## 1ST JDK Install
 * JDK 8 이상(11이상 권장) / [link](https://jdk.java.net/18/)
->![image](https://user-images.githubusercontent.com/26846464/159664872-2393e0da-634b-4209-b559-a5728356740e.png)
->- 압축 풀고 환경변수 설정
+> ![image](https://user-images.githubusercontent.com/26846464/159664872-2393e0da-634b-4209-b559-a5728356740e.png)  
+>- 압축 풀고 환경변수 설정  
 ![image](https://user-images.githubusercontent.com/26846464/159665584-dc221b66-5fab-41f7-9a56-508429b0788c.png)
 
 ## 2ND VSCode Extension install
-1. VSCode Extension 이용
+1. Use VSCode Extension
 > * Extension Pack for Java
 > ![image](https://user-images.githubusercontent.com/26846464/159666341-6756eed3-9272-4738-936f-1ec82f3b1ba4.png)
 > * Spring Boot Extension Pack
 > ![image](https://user-images.githubusercontent.com/26846464/159666555-db1be579-f448-423c-88cc-3fc1f982c100.png)  
 > Install Click!
 
-2. [WEB] MS Marketplace 이용 : [link](https://marketplace.visualstudio.com/)
+2. [WEB] Use MS Marketplace : [link](https://marketplace.visualstudio.com/)
 > ![image](https://user-images.githubusercontent.com/26846464/159667006-d39e3f56-df30-477e-9ba3-67c0bfc5d0c7.png)
 
 > * Extension Pack for Java : [link](https://marketplace.visualstudio.com/items?itemName=vscjava.vscode-java-pack)
@@ -64,3 +64,13 @@
 > test 로 옮겨서 소스라인에 녹색 화살표를 눌러 테스트 진행  
 > ![image](https://user-images.githubusercontent.com/26846464/159673441-2b17226e-67e0-4815-b030-f88fdcdc3f1e.png)  
 > 서버 테스트 완료된 모습  
+
+> 2. Spring Initializr 
+> * Connect to Website(start.spring.io) : [link](https://start.spring.io/)
+> ![image](https://user-images.githubusercontent.com/26846464/159812171-8a74db0d-786a-48b6-ab59-a4da944936e1.png)  
+> 원하는 구성 설정 후 
+> ![image](https://user-images.githubusercontent.com/26846464/159812512-8840db24-328c-45a1-be25-58ba3fe26b0f.png)  
+> ![image](https://user-images.githubusercontent.com/26846464/159812562-a6a30371-4ebc-4435-b057-9e490e415872.png)  
+> Generate : Zip Download
+> Explore And Download 
+> ![image](https://user-images.githubusercontent.com/26846464/159812788-1291fb63-acbc-4d52-9240-be52707a4179.png)  
