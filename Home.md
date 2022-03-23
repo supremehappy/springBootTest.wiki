@@ -68,6 +68,9 @@
 > 압축 풀고 VSCode로 폴더 지정
 > ![image](https://user-images.githubusercontent.com/26846464/159813059-6d0b22a8-1476-4e0e-a0cd-0cfdc4b33371.png)  
 > ![image](https://user-images.githubusercontent.com/26846464/159813088-7b4e6416-3e3b-4108-965d-053436148fcb.png)  
+> ![image](https://user-images.githubusercontent.com/26846464/159813306-1a3507d4-4180-4d17-9116-a0db91a3745b.png)  
+> 연동 완료
+
 
 > * Workspace open  
 > ![image](https://user-images.githubusercontent.com/26846464/159672567-73df2735-a264-4d31-8992-7ccc90b44601.png)  
