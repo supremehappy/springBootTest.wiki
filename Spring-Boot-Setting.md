@@ -1,13 +1,13 @@
 # Notice
 > * Spring-Boot는 인터넷이 연결된 환경이어야 함. > Spring-Boot 구축과 빌드 프로젝트가 인터넷환경에서 이뤄짐
 
-## 1ST JDK Install
+## 1st JDK Install
 * JDK 8 이상(11이상 권장) / [link](https://jdk.java.net/18/)
 > ![image](https://user-images.githubusercontent.com/26846464/159664872-2393e0da-634b-4209-b559-a5728356740e.png)  
 >- 압축 풀고 환경변수 설정  
 ![image](https://user-images.githubusercontent.com/26846464/159665584-dc221b66-5fab-41f7-9a56-508429b0788c.png)
 
-## 2ND VSCode Extension install
+## 2nd VSCode Extension install
 1. Use VSCode Extension
 > * Extension Pack for Java
 > ![image](https://user-images.githubusercontent.com/26846464/159666341-6756eed3-9272-4738-936f-1ec82f3b1ba4.png)
@@ -34,7 +34,7 @@
 > ![image](https://user-images.githubusercontent.com/26846464/159668651-6797f31f-f523-4a6f-b5eb-0908eebaa130.png)  
 > Install Complete! > VSCode ReBoot
 
-## 3TH Create Spring-Boot Project
+## 3th Create Spring-Boot Project
 > 1. VSCode 
 > * Ctrl + Shift + P > spring....
 > ![image](https://user-images.githubusercontent.com/26846464/159670601-3ae70e7c-16e5-4b29-abab-b00965448c4a.png)  
@@ -70,7 +70,6 @@
 > ![image](https://user-images.githubusercontent.com/26846464/159813088-7b4e6416-3e3b-4108-965d-053436148fcb.png)  
 > ![image](https://user-images.githubusercontent.com/26846464/159813306-1a3507d4-4180-4d17-9116-a0db91a3745b.png)  
 > 연동 완료
-
 
 > * Workspace open  
 > ![image](https://user-images.githubusercontent.com/26846464/159672567-73df2735-a264-4d31-8992-7ccc90b44601.png)  
