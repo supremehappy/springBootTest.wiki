@@ -1,3 +1,6 @@
+# Notice
+> * Spring-Boot는 인터넷이 연결된 환경이어야 함. > Spring-Boot 구축과 빌드 프로젝트가 인터넷환경에서 이뤄짐
+
 ## 1ST JDK Install
 * JDK 8 이상(11이상 권장) / [link](https://jdk.java.net/18/)
 >![image](https://user-images.githubusercontent.com/26846464/159664872-2393e0da-634b-4209-b559-a5728356740e.png)
@@ -32,6 +35,7 @@
 > Install Complete! > VSCode ReBoot
 
 ## 3TH Create Spring-Boot Project
+> 1. VSCode 
 > * Ctrl + Shift + P > spring....
 > ![image](https://user-images.githubusercontent.com/26846464/159670601-3ae70e7c-16e5-4b29-abab-b00965448c4a.png)  
 > Project Select / 여기서는 maven
